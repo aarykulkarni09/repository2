@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>authentication</title>
+        <style>
+            body{
+                font-family:sans-serif,Arial;
+                background:linear-gradient(to right,blue,yellow);
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                height:100vh;
+            }
+            .container{
+                height:auto;
+                width:400px;
+                margin:50px;
+                padding:20px;
+                background-color:rgb(58, 235, 14);
+                text-align:center;
+                align-items:center;
+                box-shadow:0 4px 10px gray;
+            }
+
+            h2{
+                color:red;
+            }
+
+            input{
+                width:90px;
+                padding:10px;
+                margin:10px 0;
+                border:1px solid black;
+                border-radius:5px;
+            }
+
+            button{
+            width:100px;
+            padding:10px;
+            background:blue;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            }
+
+           
+
+            #message{
+                margin-top:15px;
+                font-weight:bold;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <h2>Login form</h2>
+            
+
+            <input type="text" id="username" 
+            placeholder="enter your name">
+            
+            <input type="password" id="password"
+             placeholder="enter your password">
+            <br>
+
+            <button onclick="authenticate()">Login</button>
+
+            <p id="message"></p>
+        </div>
+
+        <script>
+            function authenticate(){
+                let user=
+                document.getElementById("username").value;
+                let pass= 
+                document.getElementById("password").value;
+
+                if(user === "admin" && pass === "1234")
+            {
+               window.location.href = "portfolio2.html";
+            }
+            else
+            {
+                document.getElementById("message").innerHTML =
+                 "Invalid info";
+                document.getElementById("message").style.color = 
+                "red";
+            }
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>gridcard</title>
+        <style>
+            .body{
+                font-family:Arial,sans-serif;
+                background:orangered;
+            }
+            .main-card{
+             background:lightslategray;
+             width:650px;
+             padding:14px;
+             margin:30px auto;
+             border:4px solid black;
+             border-radius:10px;
+             text-align:center;
+             box-shadow:0px 0px 10px gray;
+            }
+
+            
+
+            .product{
+              display:grid;
+              grid-template-columns:repeat(3,1fr);
+              margin:20px;
+              gap:20px;
+            }
+
+            .item{
+                width:150px;
+                background:green;
+                padding:20px;
+                border-radius:15px;
+
+            }
+
+            .item img{
+                width:100px;
+                height:100px;
+                padding:20px;
+                border-radius:10px;
+            }
+
+            .item p{
+                font-size:20px;
+                margin-top:11px;
+            }
+             
+            .main-card h1{
+                font-size:30px;
+                color:yellow;
+            }
+
+            .main-card h2{
+                color:black;
+                font-size:30px;
+            }
+
+            .main-card ul{
+                margin-left:20px;
+                text-align:left;
+                font-size:25px;
+            }
+
+        </style>
+    
+    </head>
+
+    <body>
+            <div class="main-card">
+                <h1 style="color:White;">sportiezz world</h1>
+            <div class="product">
+                <div class="item">
+                <img src="football.jpg" alt="football">
+                <p>Best footballs</p>
+                </div>
+               
+            
+
+            <div class="item">
+                <img src="studs.jpg" alt="Premium football boots">
+                <p>premium quality studs at our store</p>
+            </div>
+
+            <div class="item">
+                <img src="tabletennis.jpg" alt="table tennis bats">
+                <p>best bats to smash and custom bats with good ply and rubber</p>
+            </div>
+            </div>
+            
+            <h2>Welcome to sportiezz world!</h2>
+            <ul>
+                <li>Get sports equipment</li>
+                <li>best jurseys</li>
+                <li>sports shoes</li>
+            </ul>
+            </div>
+    
+    </body>
+</html>

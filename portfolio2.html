@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio2</title>
+    </head>
+    <style>
+        :root{
+    --bg-color: #ebcccc;
+    --primary-color: #020a1b;
+    --secondary-color: #153464;
+    --text-color: #dd0e0e;
+    --white: #f8f3f3;
+
+    --font-family: Arial, sans-serif;
+
+    --padding: 15px;
+    --margin: 20px;
+    --border-radius: 10px;
+
+    --heading-size: 2rem;
+    --subheading-size: 1.3rem;
+    --text-size: 1rem;
+
+    --shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+}
+
+header{
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: var(--padding);
+    font-size: var(--heading-size);
+}
+
+fieldset{
+    background-color: var(--white);
+    margin: var(--margin);
+    padding: var(--padding);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+h1{
+    color: var(--secondary-color);
+}
+
+button{
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--border-radius);
+}
+         
+    </style>
+
+    <body>
+        <center>
+        <header><b>My portfolio</b></header>
+        <h1>Aary Kulkarni</h1>
+        <h1>Intern in InfoYashonand</h1>
+        </center>
+        <fieldset>
+            <legend>About me</legend>
+            <h2>About me</h2>
+            <p>Hello! My name is Aary Kulkarni and I am learning BCA in V.P.Institute of management studies and research,Sangli<br>Currently doing internship in Infoyashonand</p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Skills</legend>
+            <h2>My skills</h2>
+            <ul>
+                <li>html</li>
+                <li>Css</li>
+                <li>C</li>
+                <li>MySQL</li>
+            </ul>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Education</legend>
+            <h2>My education</h2>
+            <table border="2">
+            <tr>
+                <th>Course</th>
+                <th>Institute</th>
+            </tr>
+
+            <tr>
+                <td>B.C.A</td>
+                <td>V.P.I.M.S.R</td>
+            </tr>
+
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Projects</legend>
+            <h2>My projects</h2>
+            <ol>
+                <li>News web page</li>
+                <li>Portfolios</li>
+                <li>Timetables</li>
+                <li>Online shopping web page</li>
+            </ol>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact</legend>
+            <h2>Contact me</h2>
+            <label for="name">name:</label>
+            <input type="text" id="name">
+            <br><br>
+
+            <label for="email">email id:</label>
+            <input type="email" id="email id">
+        </fieldset>
+
+        <fieldset>
+            <legend>Feedback</legend>
+            <label for="Message">Message:</label>
+            <textarea id="Message" name="Message" rows="5" cols="30">
+            </textarea>
+               </fieldset>
+
+               <button style="background-color:blue; color:white;">Message me</button>
+    </body>
+</html>

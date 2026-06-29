@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS variable</title>
+    <style>
+        :root{
+            --text-color:black;
+            --font-size:20px;
+        }
+
+        .box{
+            --box-color:red;
+            color:var(--text-color);
+            font-size:var(--font-size);
+            background-color:var(--box-color);
+            padding:30px;
+            
+        }
+
+        .boxes{
+            color:var(--text-color);
+            background-color:var(--box-color, yellow);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        Hello world
+    </div>
+
+    <div class="boxes">
+        Lion 
+    </div>
+
+    <div class="box">
+        tiger 
+    
+
+    
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Change content using html elements</title>
+        <style>
+            .main.card{
+                width:600px;
+               height:400px;
+                margin:70px;
+                padding:20px;
+                display:flex;
+                align-items:center;
+                gap:20px;
+                text-align:center;
+                
+            }
+            .card{
+                background:Orange;
+                padding:20px;
+                margin:40px;
+                box-shadow:0 4px 8px gray;
+                border:15px;
+                border-radius:15px;
+                text-align:center;
+                align-items:center;
+
+            }
+
+            .card img{
+                width:150px;
+                height:200px;
+                border-radius:20px;
+            }
+            .header{
+                font-size:20px;
+                text-aling:center;
+            }
+
+            .button{
+                background:blue;
+                color:white;
+                padding:20px;
+                border:none;
+                border-radius:10px;
+                                
+            }
+
+
+         </style>
+    </head>
+
+    <body>
+        <div class="main card">
+            <div class="left">
+           
+            <header id="change"><b>first slide</b></header>
+            
+           
+
+        <img id="demo" src="football.jpg" width="300" height="250">
+
+          <img id="next" src="cr7.jpg" width="300" height="250">
+            </div>
+        
+   
+      
+
+      <button onclick="changeContent();">Click me</button> 
+        </div>
+
+       <script>
+        function changeContent(){
+            document.getElementById("demo").src = "sho3.jpg";
+            document.getElementById("next").src = "tabletennis.jpg";
+        
+
+        
+            document.getElementById("change").innerHTML = "<b>Second slide<b>"
+            }
+       
+        </script>
+    </body>
+</html>
+
+        
+
+    

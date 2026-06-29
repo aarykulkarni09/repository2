@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,initial scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <title>Restaurant</title>
+    </head>
+    <style>
+
+        .about-box{
+            background-color:green;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 4px 10px gray;
+            max-width:600;
+            margin:auto;
+        }
+        
+        .about-box h2{
+            color:black;
+            margin-bottom:20px;
+        }
+
+        .about-box p{
+            font-size:25px;
+        }
+        
+        .container{
+            margin:30px;
+            padding:20px;
+            text-align:center;
+            
+        }
+        
+        .card img{
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card{
+           margin-bottom:30px;
+        }
+
+        .hero{
+            background-image:url(cr74.jpg);
+            background-size:contain;
+            backdround-repeat:no-repeat;
+            height:500px;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            position:relative;
+        }
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+        }
+
+        h1{
+            color:white;
+            text-size:30px;
+
+        }
+
+        #about{
+            baakground-color:rgb(208, 39, 39);
+            padding:30px;
+            border-radius:14px;
+            box-shadow:0 4px 10px black;
+        }
+    </style>
+
+    <body>
+        <nav class="navbar navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#"><b>We welcome you to our website!!</b></a>
+            </div>
+        </nav>
+
+        <section class="hero text-center text-white">
+            <div class="container text-center mt-4">
+                <h1>Welcome to Hotel CR7</h1>
+                <p><b>enjoy delicious food items and experience the taste of heaven.
+                    we are now launching new dishes in our hotel and home delivery service too so order your favourite dish now</b></p>
+                    <a href="#products" class="btn btn-danger">View menu</a>
+            </div>
+        </section>
+
+        
+            <h3>our most delicious dishes</h3>
+            <ul>
+                <li>Sweet dishes</li>
+                <li>Deserts</li>
+                <li>seafood</li>
+                <li>variety of maincource</li>
+            </ul>
+
+                <div class="container mt-4">
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="juises.jpg" class="card-img-top" alt="juises">
+                    <div class="card-body">
+                        <h5 class="card-title">Variety of fruit juise</h5>
+                        <p>Price: 500₹</p>
+                        <button class="btn btn-primary">Buy Now</button>
+                        <button class="btn btn-success">add to cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="maincourse.jpg" class="card-img-top" alt="lunch">
+                    <div class="card-body">
+                        <h5 class="card-title">Anda masala</h5>
+                        <p>Price: 500₹</p>
+                        <button class="btn btn-primary">Buy now</button>
+                        <button class="btn btn-success">add to cart</button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-md-4">
+                <div class="card">
+                    <img src="desert.jpg" class="card-img-top" alt="sweetdesert">
+                    <div class="card-body">
+                        <h5 class="card-title">chocolate icecream</h5>
+                        <p>Price: 200₹</p>
+                        <button class="btn btn-primary">Buy now</button>
+                        <button class="btn btn-success">add to cart</button>
+                    </div>
+                </div>
+             </div>
+             
+        </div>
+                
+                
+            <div id="About" class="container text-center mt-4">
+                <div class="about-box">
+                    <h2 class="text-center">About us</h2>
+                    <p class="text-center">contact: 9421771920</p>
+                    <p class="text-center">address: Shaniwar peth,madhavnagar</p>
+                    <p class="text-center">Pincode: 416-406</p>
+                </div>
+            </div>
+
+
+
+            <footer class="bg-dark text-white text-center p-4">
+                <h5>Follow us</h5>
+                <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#"><i class="fab fa-whatsapp fa-2x"></i></a>
+
+                <p>&copy hotel CR7</p>
+                
+            </footer>
+                
+    </body>
+</html>
